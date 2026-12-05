@@ -65,6 +65,7 @@ public void OnPluginStart()
 
 	PSM_Init("dr_enabled");
 	PSM_AddPluginStateChangedHook(OnPluginStateChanged);
+	PSM_AddShouldEnableCallback(IsDeathrunMap);
 
 	ClientPrefs_Init();
 	Commands_Init();
@@ -108,6 +109,12 @@ public void OnClientDisconnect(int client)
 
 public void OnMapStart()
 {
+	if (!IsDeathrunMap())
+	{
+		PSM_SetPluginState(false);
+		return;
+	}
+
 	if (!PSM_IsEnabled())
 		return;
 
@@ -119,6 +126,18 @@ public void OnMapStart()
 public void OnConfigsExecuted()
 {
 	PSM_TogglePluginState();
+}
+
+public bool IsDeathrunMap()
+{
+	char map[PLATFORM_MAX_PATH];
+	GetCurrentMap(map, sizeof(map));
+
+	char displayName[PLATFORM_MAX_PATH];
+	if (!GetMapDisplayName(map, displayName, sizeof(displayName)))
+		return false;
+
+	return strncmp(displayName, "dr_", 3, false) == 0;
 }
 
 public void OnClientCookiesCached(int client)
