@@ -1,107 +1,133 @@
 "Phrases"
 {
+	// chi - 这是简体中文
 	"Selected As Activator"
 	{
 		"en"		"You are an {blue}ACTIVATOR{default}! Activate the traps and eliminate all the {red}RUNNERS{default}!"
+		"chi"		"你是{blue}触发者{default}！激活陷阱并消灭所有{red}跑者{default}！"
 	}
 	"Selected As Runner"
 	{
 		"en"		"You are a {red}RUNNER{default}! Avoid the traps and reach the end of the map!"
+		"chi"		"你是{red}跑者{default}！躲开陷阱并抵达地图终点！"
 	}
 	"Activator Cannot Suicide"
 	{
 		"en"		"You cannot suicide as the ACTIVATOR!"
+		"chi"		"作为触发者，你不能自杀！"
 	}
 	"Menu Header"
 	{
 		"en"		"DEATHRUN NEU"
+		"chi"		"死亡奔跑 NEU"
 	}
 	"Main Menu: Title"
 	{
 		"en"		"➤ Main Menu"
+		"chi"		"➤ 主菜单"
 	}
 	"Main Menu: Queue"
 	{
 		"en"		"View activator queue (!queue)"
+		"chi"		"查看触发者队列 (!queue)"
 	}
 	"Main Menu: Preferences"
 	{
 		"en"		"Edit user preferences (!settings)"
+		"chi"		"编辑个人偏好 (!settings)"
 	}
 	"Main Menu: Hide Players"
 	{
 		"en"		"Toggle teammate visibility (!hide)"
+		"chi"		"切换队友可见性 (!hide)"
 	}
 	"Queue Menu: Title"
 	{
 		"en"		"➤ Activator Queue"
+		"chi"		"➤ 触发者队列"
 	}
 	"Your Queue Points"
 	{
 		"#format"	"{1:d}"
 		"en"		"Your queue points: {1}"
+		"chi"		"你的队列积分：{1}"
 	}
 	"No Players In Queue"
 	{
 		"en"		"There are no players in the queue"
+		"chi"		"队列中没有玩家"
 	}
 	"Preferences Menu: Title"
 	{
 		"en"		"➤ User Preferences"
+		"chi"		"➤ 个人偏好"
 	}
 	"Preference: Disable Activator Queue"
 	{
 		"en"		"Don't select me as the activator"
+		"chi"		"不要选我为触发者"
 	}
 	"Preference: Disable Activator Speed Buff"
 	{
 		"en"		"Disable activator speed boost"
+		"chi"		"禁用触发者速度加成"
 	}
 	"Preference: Disable Chat Hints"
 	{
 		"en"		"Disable chat hints"
+		"chi"		"禁用聊天提示"
 	}
 	"Queue Points Earned"
 	{
 		"#format"	"{1:d},{2:d}"
 		"en"		"You have been awarded {green}{1}{default} queue points (Total: {green}{2}{default})."
+		"chi"		"你获得了 {green}{1}{default} 点队列积分（总计：{green}{2}{default}）。"
 	}
 	"Added Queue Points"
 	{
 		"#format"	"{1:d},{2:t}"
 		"en"		"Added {green}{1}{default} queue points to {lightgreen}{2}{default}."
+		"chi"		"已为 {lightgreen}{2}{default} 添加 {green}{1}{default} 点队列积分。"
 	}
 	"Teammate Visiblity Off"
 	{
 		"en"		"Your teammates are now {gray}invisible{default} to you."
+		"chi"		"你的队友现在对你 {gray}不可见{default}。"
 	}
 	"Teammate Visiblity On"
 	{
 		"en"		"Your teammates are now {lightgreen}visible{default} to you."
+		"chi"		"你的队友现在对你 {lightgreen}可见{default}。"
 	}
 	"Chat Hint Prefix"
 	{
 		"en"	"{green}PROTIP: {default}"
+		"chi"		"{green}进阶提示：{default}"
 	}
 	"Chat Hint Credits"
 	{
 		"#format"	"{1:s}"
 		"en"		"You are currently playing {royalblue}Deathrun Neu{default} ({1}) by {lightgreen}Mikusch{default}."
+		"chi"		"你正在游玩由 {lightgreen}Mikusch{default} 制作的 {royalblue}Deathrun Neu{default}（{1}）。"
 	}
 	"Chat Hint 1"
 	{
 		"en"		"As an {blue}ACTIVATOR{default}, you can utilize ranged weapons to activate traps from a distance."
+		"chi"		"作为{blue}触发者{default}，你可以使用远程武器从远处激活陷阱。"
 	}
 	"Chat Hint 2"
 	{
 		"en"		"You can check the current activator queue using the {cyan}/queue{default} command."
+		"chi"		"你可以使用 {cyan}/queue{default} 命令查看当前的触发者队列。"
 	}
 	"Chat Hint 3"
 	{
 		"en"		"You can edit your user preferences using the {cyan}/settings{default} command."
+		"chi"		"你可以使用 {cyan}/settings{default} 命令编辑个人偏好。"
 	}
 	"Chat Hint 4"
 	{
 		"en"		"Can't see in crowded areas? Hide other players using the {cyan}/settings{default} menu or by binding a key to the {cyan}+sm_hide{default} command."
+		"chi"		"在拥挤区域看不清？使用 {cyan}/settings{default} 菜单隐藏其他玩家，或将按键绑定到 {cyan}+sm_hide{default} 命令。"
 	}
 }
